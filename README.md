@@ -67,6 +67,7 @@ Table of Contents
    * https://spyse.com/ - OSINT search engine that provides fresh data about the entire web, storing all data in its own DB, interconnect finding data and has some cool features.
    * http://www.metasploit.com/ - World's most used penetration testing software
    * https://findsubdomains.com - Online subdomains scanner service with lots of additional data. works using OSINT.
+   * https://github.com/theluckystrike/subdomain-finder-mcp - Subdomain Finder MCP - Open-source Model Context Protocol server for passive subdomain discovery via Certificate Transparency logs with zero API keys.
    * https://cc.la - Free online toolkit for WHOIS, RDAP, DNS, IP WHOIS, SSL certificate lookup, name server history, network diagnostics (ping/traceroute/MTR), and domain monitoring. No sign-up required.
    * https://vacato.io - Free RDAP domain watchlist: scheduled checks + Telegram/email/Slack when status looks available. Not a registrar or drop-catcher. Free tier: 10 domains.
    * https://github.com/BlessedRebuS/Krawl - Cloud-native Web deception server and anti-crawler.
