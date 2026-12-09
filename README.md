@@ -285,6 +285,7 @@ Table of Contents
    * https://testssl.sh/ - A command line tool which checks a website's TLS/SSL ciphers, protocols and cryptographic flaws.
    * [Scorifya](https://www.scorifya.com) - 0–100 security score for any website covering TLS, security headers (CSP, HSTS, X-Frame-Options), cookies, DNS, and email signals (SPF, DKIM, DMARC) with ranked fix steps.
    * [ImmuniWeb SSL Security Test](https://www.immuniweb.com/ssl/) - a free online tool that checks the security of a website or email server’s SSL/TLS configuration. Сhecks compliance with security standards such as NIST, HIPAA, PCI DSS, and GDPR. 10 free tests per month (without account)
+* [fored.id/audit](https://fored.id/audit) - Free 10-second live TLS/X.509, HTTP security headers, TTFB, and SEO scanner (web + JSON API, no signup).
 
 ## Security Ruby on Rails
 
