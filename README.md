@@ -58,6 +58,7 @@ Table of Contents
    * [AppSec Santa](https://appsecsanta.com) - Independent comparison of 129+ web application security tools across SAST, DAST, SCA, and more.
 
 ## Tools
+ * https://coresec.io - CoreSec.io - Passive website and API security scanner: TLS, security headers, DNS and email auth, open ports, exposed source maps and leaked client keys, with the exact fix for each finding. Free, no install.
    * https://github.com/bad-antics/nullsec-linux - NullSec Linux - Security distribution with pre-configured web application testing tools
    * https://github.com/bad-antics/nullsec-webfuzz - NullSec WebFuzz - Web application fuzzing framework
    * https://github.com/poszothebuilder/nextjs-security-headers-starter - Dependency-free Next.js security headers starter with CSP, HSTS, and a production verifier for CI.
