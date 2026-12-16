@@ -58,7 +58,7 @@ Table of Contents
    * [AppSec Santa](https://appsecsanta.com) - Independent comparison of 129+ web application security tools across SAST, DAST, SCA, and more.
 
 ## Tools
-   * https://browserbox.io/go/int-awesome-web-hacking?to=evaluate - BrowserBox: commercial remote browser isolation with remote DevTools for inspecting web applications.
+   * https://browserbox.io - BrowserBox: commercial remote browser isolation with remote DevTools for inspecting web applications.
    * https://github.com/bad-antics/nullsec-linux - NullSec Linux - Security distribution with pre-configured web application testing tools
    * https://github.com/bad-antics/nullsec-webfuzz - NullSec WebFuzz - Web application fuzzing framework
    * https://github.com/poszothebuilder/nextjs-security-headers-starter - Dependency-free Next.js security headers starter with CSP, HSTS, and a production verifier for CI.
