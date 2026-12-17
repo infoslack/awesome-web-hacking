@@ -173,6 +173,7 @@ Table of Contents
 - [UpClaw](https://github.com/okdkebm/UpClaw) - AI-driven web pentest CLI; single zero-dependency Python file (29 built-in checks + 16 external tool adapters + evidence reports).
 - [HTTP Detection Agent](https://github.com/ai-blueteam/http-detection-agent) - open-source, local-first HTTP attack detector: Rust CLI with 76 detections across 62 behavior families (injection, traversal, request smuggling, SSRF, XXE, deserialization, and more), plus a local MCP server for agent-driven triage
 - [KeyDrift](https://keydrift.dev) - Scans deployed HTML and JavaScript for exposed secrets while recognizing public browser credentials that should not be treated as leaks.
+- [secu.tools Security Headers Checker](https://secu.tools/tools/security-headers-checker) - Inspects HTTP security headers (CSP, HSTS, X-Frame-Options, Referrer-Policy, Permissions-Policy) and provides Nginx, Apache, Cloudflare, and Next.js configuration snippets.
 
 
 
