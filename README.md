@@ -175,6 +175,7 @@ Table of Contents
 - [KeyDrift](https://keydrift.dev) - Scans deployed HTML and JavaScript for exposed secrets while recognizing public browser credentials that should not be treated as leaks.
 - [RedAmon](https://github.com/samugit83/redamon) - open-source, self-hosted AI penetration testing framework: maps the attack surface into a graph, exploits it from a Kali sandbox with human approval gates, and opens pull requests that fix what it finds
 - [Pentool](https://github.com/DrXOps/pentool) - Async terminal UI for web security testing that combines an intercepting proxy, repeater, intruder, vulnerability scanner, and reconnaissance in one workflow.
+- [scanfuse](https://github.com/gencay-e/scanfuse) - Offline CLI that merges and deduplicates findings across 11 scanner formats (Nmap, Nuclei, OWASP ZAP, Burp Suite, Nessus, Trivy, SARIF, Semgrep, Grype, Nikto, testssl.sh) into Markdown, HTML, JSON, CSV, SARIF, or PDF reports.
 
 
 
