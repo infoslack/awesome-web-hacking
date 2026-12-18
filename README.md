@@ -183,6 +183,7 @@ Table of Contents
 
 
 
+   * [isitcooked](https://github.com/ukraine/isitcooked) - Zero-dependency CLI and GitHub Action that runs passive pre-launch checks locally: security headers, SPF/DMARC, exposed /.env and /.git, and public source maps.
 ## Cheat Sheets
 
    * http://n0p.net/penguicon/php_app_sec/mirror/xss.html - XSS cheatsheet
