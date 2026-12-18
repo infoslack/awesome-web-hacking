@@ -4,12 +4,10 @@ Thanks for helping with this list. It exists for people who want to learn web ap
 
 ## What gets accepted
 
-An entry needs to pass all four checks:
-
-1. **On topic.** It tests, attacks, or teaches how to attack or defend web applications. Domain marketplaces, people search, general OSINT, and generic developer tooling are out of scope.
-2. **Has a track record.** Open-source projects need at least three months of continuous activity or clear adoption (around 100 stars). Closed-source services are only added when they are already a well-known reference.
-3. **Adds something new.** The list already covers some categories well, such as HTTP security header checkers, JWT auditors, and secret scanners. A new entry in a covered category has to do something the existing ones do not.
-4. **Not an advertisement.** Paid products without a genuinely usable free tier are not added.
+- **It is about web application security.** Tools, labs, courses, books, and references that test, attack, or teach how to attack or defend web applications. Domain marketplaces, people search, and generic developer tooling are out of scope.
+- **It is usable today.** New and small projects are welcome, but the link has to lead to something a reader can actually use: a public repository with a license and a README, or a page that opens without a sign-up wall.
+- **It adds something.** Some categories are already well covered, such as HTTP security header checkers. A new entry there should do something the existing ones do not.
+- **It is described honestly.** Paid or proprietary entries are fine when they have a usable free tier and the description says what is free.
 
 ## How to submit
 
