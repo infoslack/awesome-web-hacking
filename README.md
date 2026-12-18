@@ -58,7 +58,6 @@ Table of Contents
    * [AppSec Santa](https://appsecsanta.com) - Independent comparison of 129+ web application security tools across SAST, DAST, SCA, and more.
 
 ## Tools
-   * https://github.com/hoehyeonlab/php-cve-2026-109618-check - php2shell-check: read-only detector for PHP CVE-2026-109618/109619 (CVSS 9.2) that scans the host and running Docker containers for vulnerable PHP.
    * https://github.com/bad-antics/nullsec-linux - NullSec Linux - Security distribution with pre-configured web application testing tools
    * https://github.com/bad-antics/nullsec-webfuzz - NullSec WebFuzz - Web application fuzzing framework
    * https://github.com/poszothebuilder/nextjs-security-headers-starter - Dependency-free Next.js security headers starter with CSP, HSTS, and a production verifier for CI.
@@ -76,7 +75,6 @@ Table of Contents
    * https://github.com/ASCIT31/Dark-Moon - Darkmoon is an open source (GPL-3.0) autonomous AI penetration testing platform that orchestrates 80+ tools over MCP with dedicated per-technology offensive sub-agents (GraphQL, Spring Boot, ASP.NET, Node.js, Flask, PHP, Ruby) and keeps a per-finding evidence trail.
    * https://github.com/BugTraceAI/BugTraceAI - BugTraceAI is an open-source multi-agent platform for authorized web application security testing with validation, evidence capture, and reporting.
    * https://github.com/TayfurYldz/headerproof - HeaderProof is an evidence-gated active scanner for authorized testing of CORS, CSRF, header injection/response splitting, cache poisoning, and content spoofing, with SARIF/JSONL output and reproducible proof states.
-   * https://github.com/TayfurYldz/headerproof - HeaderProof is a developer-alpha, low-noise active scanner for authorized testing of header-driven web security leads such as CORS misconfiguration, response splitting, cache poisoning candidates, and reflection paths, with explicit evidence gates and false-positive suppression.
    * https://github.com/PastLiiight/supabase-rls-browser-checker - Single-file, zero-upload MIT browser security auditor for Supabase Row-Level Security (RLS) policies, PostgreSQL table-locking DDL, .env secret leaks, and Stripe webhook verification (12 deterministic rules + copyable SQL hardening patches, 100% client-side).
    * https://github.com/ANVEAI/anve-offsec - Autonomous AI security engineer & bug bounty platform in Kali Linux featuring stateful Hermes reasoning, OpenClaw Chromium browser sidecar, and Qdrant vector strategy RAG. 🇮🇳
    * https://github.com/sullo/nikto - Nikto web server scanner
@@ -100,6 +98,7 @@ Table of Contents
    * https://github.com/RUB-NDS/WS-Attacker - WS-Attacker is a modular framework for web services penetration testing
    * https://github.com/wpscanteam/wpscan - WPScan is a black box WordPress vulnerability scanner
    * https://github.com/own2pwn-fr/wp2shell-detect - Blackbox, non-intrusive detector for the wp2shell pre-auth RCE chain in WordPress core (CVE-2026-63030 / CVE-2026-60137); fingerprints the core version from public sources and flags vulnerable installs without exploiting them
+   * https://github.com/hoehyeonlab/php-cve-2026-109618-check - php2shell-check: read-only detector for PHP CVE-2026-109618/109619 (CVSS 9.2) that scans the host and running Docker containers for vulnerable PHP.
    * http://sourceforge.net/projects/paros/ Paros proxy
    * https://www.owasp.org/index.php/Category:OWASP_WebScarab_Project Web Scarab proxy
    * https://code.google.com/p/skipfish/ Skipfish, an active web application security reconnaissance tool
@@ -182,10 +181,11 @@ Table of Contents
 - [scanfuse](https://github.com/gencay-e/scanfuse) - Offline CLI that merges and deduplicates findings across 11 scanner formats (Nmap, Nuclei, OWASP ZAP, Burp Suite, Nessus, Trivy, SARIF, Semgrep, Grype, Nikto, testssl.sh) into Markdown, HTML, JSON, CSV, SARIF, or PDF reports.
 - [Rust Suite](https://github.com/BobongKu/rust-suite) - Open-source (AGPL-3.0) native Rust and Tauri desktop intercepting proxy workbench for HTTP/1.1, HTTP/2, WebSocket, and non-HTTP TCP testing with Repeater, Intruder, Decoder, Comparer, and local project saves.
 - [OniOps](https://github.com/ares-369/oniops) - open-source, self-hosted framework for scoped web/API testing: OpenAPI BOLA/BFLA checks, evidence-checked findings and token-free retest of each finding (beta).
+- [Violin](https://github.com/Strategic-Automation/violin) - AI-native pentest framework and Hermes agent profile/plugin for autonomous, human-in-the-loop offensive security (IDOR/SSRF/XSS triage, multi-stage agentic testing).
+- [isitcooked](https://github.com/ukraine/isitcooked) - Zero-dependency CLI and GitHub Action that runs passive pre-launch checks locally: security headers, SPF/DMARC, exposed /.env and /.git, and public source maps.
 
 
 
-   * [isitcooked](https://github.com/ukraine/isitcooked) - Zero-dependency CLI and GitHub Action that runs passive pre-launch checks locally: security headers, SPF/DMARC, exposed /.env and /.git, and public source maps.
 ## Cheat Sheets
 
    * http://n0p.net/penguicon/php_app_sec/mirror/xss.html - XSS cheatsheet
@@ -196,12 +196,6 @@ Table of Contents
    * [Pentest Mindmap](https://pentestmindmap.com/en) - Interactive mindmap with 11,600+ pentesting commands across 32 categories. Searchable with one-click copy.
 
 ## Docker images for Penetration Testing
-
-* [Violin](https://github.com/Strategic-Automation/violin) - AI-native pentest framework and Hermes agent profile/plugin for autonomous, human-in-the-loop offensive security (IDOR/SSRF/XSS triage, multi-stage agentic testing).
-
-
-* [Violin](https://github.com/Strategic-Automation/violin) - AI-native pentest framework and Hermes agent profile/plugin for autonomous, human-in-the-loop offensive security (IDOR/SSRF/XSS triage, multi-stage agentic testing).
-
 
    * `docker pull kalilinux/kali-linux-docker` [official Kali Linux](https://hub.docker.com/r/kalilinux/kali-linux-docker/)
    * `docker pull blackarchlinux/blackarch` [official BlackArch Linux](https://hub.docker.com/r/blackarchlinux/blackarch)
