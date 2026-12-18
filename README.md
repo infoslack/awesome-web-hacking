@@ -174,6 +174,7 @@ Table of Contents
 - [HTTP Detection Agent](https://github.com/ai-blueteam/http-detection-agent) - open-source, local-first HTTP attack detector: Rust CLI with 76 detections across 62 behavior families (injection, traversal, request smuggling, SSRF, XXE, deserialization, and more), plus a local MCP server for agent-driven triage
 - [KeyDrift](https://keydrift.dev) - Scans deployed HTML and JavaScript for exposed secrets while recognizing public browser credentials that should not be treated as leaks.
 - [RedAmon](https://github.com/samugit83/redamon) - open-source, self-hosted AI penetration testing framework: maps the attack surface into a graph, exploits it from a Kali sandbox with human approval gates, and opens pull requests that fix what it finds
+- [Pentool](https://github.com/DrXOps/pentool) - Async terminal UI for web security testing that combines an intercepting proxy, repeater, intruder, vulnerability scanner, and reconnaissance in one workflow.
 
 
 
