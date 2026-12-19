@@ -183,6 +183,7 @@ Table of Contents
 - [isitcooked](https://github.com/ukraine/isitcooked) - Zero-dependency CLI and GitHub Action that runs passive pre-launch checks locally: security headers, SPF/DMARC, exposed /.env and /.git, and public source maps.
 - [UUSEC WAF](https://github.com/Safe3/uusec-waf) - Free, open-source web application firewall and API security gateway.
 - [Z0Scan](https://github.com/JiuZero/z0scan) - Lightweight active and passive web vulnerability scanner with external plugin support.
+- [es-chromium web scan](https://eyalsec.com/tools/es-chromium) - Hosted DOM XSS scan that shows where data from the URL, referrer, or messages reaches HTML or script in a page. Proprietary; free for 3 scans a week without an account.
 
 
 
