@@ -183,6 +183,8 @@ Table of Contents
 - [isitcooked](https://github.com/ukraine/isitcooked) - Zero-dependency CLI and GitHub Action that runs passive pre-launch checks locally: security headers, SPF/DMARC, exposed /.env and /.git, and public source maps.
 - [UUSEC WAF](https://github.com/Safe3/uusec-waf) - Free, open-source web application firewall and API security gateway.
 - [Z0Scan](https://github.com/JiuZero/z0scan) - Lightweight active and passive web vulnerability scanner with external plugin support.
+- [MCPCheck](https://github.com/mayleaf/mcpcheck) - Zero-dependency CLI, GitHub Action, and MCP server that audits `mcp.json` configurations for hardcoded secrets, unpinned `npx` supply-chain risks, and hidden tool-schema token bloat.
+- [SecHeader](https://github.com/mayleaf/secheader) - Open-source CLI, MCP server, and live scanner auditing HTTP security headers (CSP, HSTS, X-Frame-Options, Referrer-Policy, Permissions-Policy) and cookie flags.
 
 
 
@@ -298,6 +300,7 @@ Table of Contents
    * [Scorifya](https://www.scorifya.com) - 0–100 security score for any website covering TLS, security headers (CSP, HSTS, X-Frame-Options), cookies, DNS, and email signals (SPF, DKIM, DMARC) with ranked fix steps.
    * [ImmuniWeb SSL Security Test](https://www.immuniweb.com/ssl/) - a free online tool that checks the security of a website or email server’s SSL/TLS configuration. Сhecks compliance with security standards such as NIST, HIPAA, PCI DSS, and GDPR. 10 free tests per month (without account)
    * [QuantaScan](https://quantashield.org/quantascan/) - Free, no-signup external check of TLS 1.0 to 1.3, the certificate, HSTS and hybrid post-quantum key exchange (certificate algorithm reported separately), plus SPF, DKIM, DMARC, DNSSEC and CAA, with a plain-English fix for each finding.
+   * [SSLCheck](https://sslcheck.mayleaf.dev) - Free, no-signup external SSL/TLS certificate, expiry, chain, TLS 1.3, and HSTS auditor with open-source CLI and MCP server ([GitHub](https://github.com/mayleaf/sslcheck)).
 
 ## Security Ruby on Rails
 
