@@ -183,6 +183,7 @@ Table of Contents
 - [isitcooked](https://github.com/ukraine/isitcooked) - Zero-dependency CLI and GitHub Action that runs passive pre-launch checks locally: security headers, SPF/DMARC, exposed /.env and /.git, and public source maps.
 - [UUSEC WAF](https://github.com/Safe3/uusec-waf) - Free, open-source web application firewall and API security gateway.
 - [Z0Scan](https://github.com/JiuZero/z0scan) - Lightweight active and passive web vulnerability scanner with external plugin support.
+- [PentestOrbit](https://pentestorbit.runlocaltools.com/) - Browser-local penetration test report builder for web app, API and network engagements: OWASP WSTG / API Top 10 methodology presets, CVSS 3.1/4.0 scoring, CWE/OWASP mapping, evidence screenshots, severity chart, print-to-PDF and Markdown export. Free core with a one-time $29 Pro license; no data leaves the browser.
 
 
 
