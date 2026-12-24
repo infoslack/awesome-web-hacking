@@ -167,6 +167,7 @@ Table of Contents
 - [ARS3NAL](https://github.com/inflictx/Arsenal) - Offline-first, searchable arsenal: ~1500 payloads, command generator, GTFOBins, wordlists, embedded CyberChef, reverse shells and 70 checklists.
 - [Mozilla - HTTP Observatory](https://developer.mozilla.org/en-US/observatory) - Developed by Mozilla, the HTTP Observatory performs an in-depth assessment of a site’s HTTP headers and other key security configurations.
 - [HTTP Security Report](https://httpsecurityreport.com/) - Get an instant report of how your website measures up to the best practices.
+- [alexi.sh HTTP Security Headers Checker](https://alexi.sh/tools/http-security-headers) - Free online checker that grades HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy and Permissions-Policy for any public URL, follows redirects and explains how to fix each missing header. No signup.
 - [ImmuniWeb CyberScore](https://www.immuniweb.com/cyberscore/) - free cybersecurity, privacy and AI security rating of your company, partners or suppliers
 - [ImmuniWeb - Website Security Test](https://www.immuniweb.com/websec/) - Checks for web security vulnerabilities, AI bot protection, HTTP security and privacy headers, DNSSEC configuration, CSP, and compliance with GDPR and PCI DSS.  10 free tests per month (without account)
 - [Pentest Tools - Website Vulnerability Scanner](https://pentest-tools.com/website-vulnerability-scanning/website-scanner) - detects SQLi, XSS, command injection, XXE, and 75+ more web app vulnerabilities
