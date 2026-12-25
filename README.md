@@ -183,6 +183,7 @@ Table of Contents
 - [isitcooked](https://github.com/ukraine/isitcooked) - Zero-dependency CLI and GitHub Action that runs passive pre-launch checks locally: security headers, SPF/DMARC, exposed /.env and /.git, and public source maps.
 - [UUSEC WAF](https://github.com/Safe3/uusec-waf) - Free, open-source web application firewall and API security gateway.
 - [Z0Scan](https://github.com/JiuZero/z0scan) - Lightweight active and passive web vulnerability scanner with external plugin support.
+- [R7Lab Chrome Extension Security Auditor](https://r7ai.xyz/ext) - Free, no-signup Chrome Web Store MV3 manifest.json auditor that parses install-time and optional permissions, broad host wildcards, and externally_connectable surfaces for any extension ID, with a 30-extension census and free JSON API.
 
 
 
