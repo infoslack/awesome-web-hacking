@@ -183,6 +183,7 @@ Table of Contents
 - [isitcooked](https://github.com/ukraine/isitcooked) - Zero-dependency CLI and GitHub Action that runs passive pre-launch checks locally: security headers, SPF/DMARC, exposed /.env and /.git, and public source maps.
 - [UUSEC WAF](https://github.com/Safe3/uusec-waf) - Free, open-source web application firewall and API security gateway.
 - [Z0Scan](https://github.com/JiuZero/z0scan) - Lightweight active and passive web vulnerability scanner with external plugin support.
+- [Slurp](https://github.com/slupsec/slurp) - Open-source (Apache-2.0) intercepting proxy with a browser-based UI for replaying and fuzzing requests, comparing access between user roles, and running Nuclei HTTP templates.
 
 
 
