@@ -183,6 +183,7 @@ Table of Contents
 - [isitcooked](https://github.com/ukraine/isitcooked) - Zero-dependency CLI and GitHub Action that runs passive pre-launch checks locally: security headers, SPF/DMARC, exposed /.env and /.git, and public source maps.
 - [UUSEC WAF](https://github.com/Safe3/uusec-waf) - Free, open-source web application firewall and API security gateway.
 - [Z0Scan](https://github.com/JiuZero/z0scan) - Lightweight active and passive web vulnerability scanner with external plugin support.
+- [Blackwall](https://github.com/KaanUlusoytxt/Blackwall) - Open-source (MIT) intercepting proxy with Repeater, Intruder and scanners that an AI agent can also use over MCP; it limits what the agent may send, asks for your approval, and counts a finding as proven only after reproducing it.
 
 
 
