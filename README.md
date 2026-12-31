@@ -183,6 +183,7 @@ Table of Contents
 - [isitcooked](https://github.com/ukraine/isitcooked) - Zero-dependency CLI and GitHub Action that runs passive pre-launch checks locally: security headers, SPF/DMARC, exposed /.env and /.git, and public source maps.
 - [UUSEC WAF](https://github.com/Safe3/uusec-waf) - Free, open-source web application firewall and API security gateway.
 - [Z0Scan](https://github.com/JiuZero/z0scan) - Lightweight active and passive web vulnerability scanner with external plugin support.
+- [Sumlator](https://sumlator.com/explorer) - Passive web reconnaissance search engine over raw HTML, HTTP headers, scripts, paths, reverse IP/ASN pivots, 126.1M-domain Common Crawl backlinks, and aggregate web CVE telemetry across 6.6M+ crawled websites; free without sign-up, with public JSON API and 20-tool MCP server.
 
 
 
