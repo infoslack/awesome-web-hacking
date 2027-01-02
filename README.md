@@ -298,6 +298,7 @@ Table of Contents
    * [Scorifya](https://www.scorifya.com) - 0–100 security score for any website covering TLS, security headers (CSP, HSTS, X-Frame-Options), cookies, DNS, and email signals (SPF, DKIM, DMARC) with ranked fix steps.
    * [ImmuniWeb SSL Security Test](https://www.immuniweb.com/ssl/) - a free online tool that checks the security of a website or email server’s SSL/TLS configuration. Сhecks compliance with security standards such as NIST, HIPAA, PCI DSS, and GDPR. 10 free tests per month (without account)
    * [QuantaScan](https://quantashield.org/quantascan/) - Free, no-signup external check of TLS 1.0 to 1.3, the certificate, HSTS and hybrid post-quantum key exchange (certificate algorithm reported separately), plus SPF, DKIM, DMARC, DNSSEC and CAA, with a plain-English fix for each finding.
+   * [Keystore & TLS Cert Studio](https://github.com/Liebreich-Software/keystore-tls-studio) - Offline X.509, PEM, DER, JKS, and PKCS#12 certificate and keystore inspector for VS Code and JetBrains with expiry and weak-crypto diagnostics (free single-file core with zero account or telemetry; optional paid Team Pro features).
 
 ## Security Ruby on Rails
 
