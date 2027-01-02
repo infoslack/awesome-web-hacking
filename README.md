@@ -183,6 +183,7 @@ Table of Contents
 - [isitcooked](https://github.com/ukraine/isitcooked) - Zero-dependency CLI and GitHub Action that runs passive pre-launch checks locally: security headers, SPF/DMARC, exposed /.env and /.git, and public source maps.
 - [UUSEC WAF](https://github.com/Safe3/uusec-waf) - Free, open-source web application firewall and API security gateway.
 - [Z0Scan](https://github.com/JiuZero/z0scan) - Lightweight active and passive web vulnerability scanner with external plugin support.
+- [IshAstra](https://github.com/hacker-194/IshAstra) - Self-hosted web and API scanner that tests only hosts in a recorded scope, repeats a check after a fix, and issues a signed proof that others can verify (AGPL-3.0 core, beta).
 
 
 
